@@ -99,6 +99,7 @@ footer { display: flex; justify-content: space-between; align-items: center; gap
 .april .hero::after { content:""; position:absolute; z-index:-1; inset:0; background:linear-gradient(90deg,#161a18e8 0%,#161a187e 58%,#161a181c 100%); }
 .april .hero-content { max-width:720px; color:#f7f5ed; }
 .april .hero-content .kicker { color:#ead99f; }
+.april .eyebrow, .april .month-nav a { color:#6b581c; }
 .april .hero-visual { position:absolute; z-index:-2; inset:0; width:100%; height:100%; max-height:none; }
 .april .hero-visual img { aspect-ratio:auto; }
 .april .hero-visual figcaption { right:24px; bottom:22px; background:#161a18b3; color:#fff; }
@@ -194,6 +195,7 @@ footer { display: flex; justify-content: space-between; align-items: center; gap
 .december { --paper:#172f3c; --paper-alt:#f8f4e9; --ink:#f3ecd9; --muted:#c8d0ce; --accent:#a64b4b; --line:#3e5760; }
 .december .hero { grid-template-columns:.95fr 1.05fr; color:#f8f4e9; background:#173746; }
 .december .hero-content .kicker { color:#dec992; }
+.december .eyebrow, .december .month-nav a { color:#dec992; }
 .december .hero-visual { padding:8px; border:1px solid #dec992; }
 .december .hero-visual img { aspect-ratio:4/5; }
 .december .month-mark { border-color:#dec992; }
